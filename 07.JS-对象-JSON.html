@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //自定义对象
+        // var user = {
+        //     name:"tom",
+        //     age : 10,
+        //     gender : "male",
+        //     //方式一
+        //     eat :function(){
+        //         alert("用膳");
+        //     },
+        //     //方式二
+        //     eats(){
+        //         alert("用膳");
+        //     }
+        // }
+
+        // alert(user.name);
+        // user.eat();
+
+
+        //定义json
+        var jsonStr = '{"name" : "tom","age" : 10,"gender" : "male","addr":["北京","上海","陕西"]}';
+        //JSON字符串-js对象
+        var obj = JSON.parse(jsonStr);
+        alert(obj.name);
+        //js对象-JSON字符串
+        var js = JSON.stringify(obj)
+        alert(js)
+
+    </script>
+</body>
+</html>

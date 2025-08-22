@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src = "js/vue.js">
+
+    </script>
+</head>
+<body>
+    <div id = "app">
+        <!-- v-bind 绑定属性值-->
+        <a v-bind:href="url"></a>
+        <a :href="url">链接1</a>
+        <br>
+        <!-- v-model:双向数据绑定 -->
+        <input type="text" v-model="url">
+        <br><br>
+        <!-- v-on:事件绑定 -->
+        <input type="button" value="点我一下" @click="handler()">
+
+        <div v-for="addr in addrs">{{addr}}</div>
+
+        <div v-for="(addr,index) in addrs">{{index}},{{addr}}</div>
+
+
+    </div>
+    
+    
+</body>
+<script>
+    
+    const {createApp} = Vue;
+    createApp({
+        data(){
+            return{
+                // url:"https://www.baidu.com"
+                addrs:["北京","上海","西安","成都","深圳"]
+            
+            }
+        },
+        methods :{
+            handler : function(){
+                alert("你点我干嘛##")
+            }
+        }
+    }).mount("#app");
+
+
+</script>
+</html>

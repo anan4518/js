@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-对象-案例</title>
+</head>
+<body>
+    <img id = "h1" src="img/off.png" >
+    <br><br>
+    <div class="cls">传智教育</div>
+    <br>
+    <div class="cls">黑马程序员</div>
+    <br>
+    <input type="checkbox" name="hobby">电影
+    <input type="checkbox" name="hobby">旅游
+    <input type="checkbox" name="hobby">游戏
+</body>
+<script>
+    //点亮灯泡
+    document.getElementById("h1").src="img/open.jpeg";
+
+
+    //将所有div标签后都加上very good（红色字体）
+    var trs = document.getElementsByClassName("cls");
+    for(var i = 0;i < trs.length;i++){
+        trs[i].innerHTML += "<span style = 'color:red;'> very good</span>";
+    }
+    //将所有复选框呈现选中状态
+    var checkboxes= document.getElementsByName("hobby")
+    for (var i = 0; i < checkboxes.length; i++) {
+        checkboxes[i].checked = true;
+    }
+</script>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="h" src="img/off.png"><br>
+    <!-- onclick 是一个事件处理器（event handler），它监听用户的点击操作。 -->
+    <input type="button" id = "h1" value="点亮" onclick="off()">
+    <input type="button" id = "h2" value="熄灭" onclick="down()">
+    <br><br>
+    <input type="text" value="ITCASE" onblur="handleBlur(this)" onfocus="handleFocus(this)">
+    <br><br>
+    <input type="checkbox" name="hobby">电影
+    <input type="checkbox" name="hobby">旅游
+    <input type="checkbox" name="hobby">游戏
+    <br>
+    <input type="button" id = "h3" value="全选" onclick="selects()">
+    <input type="button" id = "h4" value="反选" onclick="reverseSelect()">
+    
+</body>
+<script>
+    //点亮
+    function off(){
+        document.getElementById("h").src="img/open.jpeg";
+    }
+    //熄灭
+    function down(){
+        document.getElementById("h").src="img/off.png";
+    }
+    //文本聚焦展示小写，离焦展示大写
+    function handleFocus(inputElement){
+        // inputElement.value = inputElement.value.toLowerCase();
+        inputElement.value = inputElement.value.toLowerCase();
+    }
+    //离焦
+    function handleBlur(inputElement){
+        inputElement.value = inputElement.value.toUpperCase();
+    }
+
+    //全选
+    function selects(){
+        var checkboxes = document.getElementsByName("hobby");
+        for(var i = 0; i < checkboxes.length ; i++){
+            checkboxes[i].checked = true;
+        }
+        
+    }
+    
+    //反选
+    function reverseSelect(){
+        var checkboxes = document.getElementsByName("hobby");
+        for(var i = 0; i < checkboxes.length ; i++){
+            checkboxes[i].checked = !checkboxes[i].checked;
+        }
+    }
+
+</script>
+</html>
